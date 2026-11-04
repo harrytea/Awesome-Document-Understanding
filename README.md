@@ -23,6 +23,8 @@ continue update 🤗
 <details open>
 <summary>MiniCPM</summary>
 
+- [MiniCPM-OCR: Fast, accurate OCR with correctness assessment](https://github.com/OpenBMB/MiniCPM-OCR) **(OpenBMB)** | 26.10.27
+- [MiniCPM-V 4.7](https://github.com/OpenBMB/MiniCPM-V) **(OpenBMB)** | 26.10.12
 - [MiniCPM-o 4.5: Towards Real-Time Full-Duplex Omni-Modal Interaction](https://arxiv.org/abs/2604.27393) **(OpenBMB)** | 26.4.30
 - [MiniCPM-SALA: Hybridizing Sparse and Linear Attention for Efficient Long-Context Modeling](https://arxiv.org/abs/2602.11761) **(OpenBMB)** | 26.2.12
 - [InfLLM-V2: Dense-Sparse Switchable Attention for Seamless Short-to-Long Adaptation](https://arxiv.org/abs/2509.24663) **(THU,OpenBMB,HIT)** | 25.9.29
@@ -41,6 +43,7 @@ continue update 🤗
 <summary>VILA</summary>
 
 
+- [Scaling RL to Long Videos](https://arxiv.org/abs/2507.07966) **(NVIDIA,MIT,HKU,UCB)** | 25.7.10
 - [NVILA: Efficient Frontier Visual Language Models](https://arxiv.org/abs/2412.04468) **(NVIDIA,MIT,UCB,TW,THU)** | 24.12.5
 - [VILA-U: a Unified Foundation Model Integrating Visual Understanding and Generation](https://arxiv.org/abs/2409.04429) **(THU,MIT,NVIDIA,UCB,UCSD)** | 24.9.6
 - [LongVILA: Scaling Long-Context Visual Language Models for Long Videos](https://arxiv.org/abs/2408.10188) **(NVIDIA,MIT,KAUST)** | 24.8.19
@@ -66,9 +69,12 @@ continue update 🤗
 <details open>
 <summary>Qwen</summary>
 
+- [Qwen3.8-Max: A New Bar for Coding and Cowork](https://qwen.ai/blog?id=qwen3.8) **(Alibaba)** | 26.8.3
+- [Qwen3.5-Omni Technical Report](https://arxiv.org/abs/2604.15804) **(Alibaba)** | 26.4.17
 - [Qwen3-VL Technical Report](https://arxiv.org/abs/2511.21631) **(Alibaba)** | 25.11.26
 - [Qwen3-Omni Technical Report](https://arxiv.org/abs/2509.17765) **(Alibaba)** | 25.9.22
 - [Qwen3 Technical Report](https://arxiv.org/abs/2505.09388) **(Alibaba)** | 25.5.14
+- [Qwen2.5-Omni Technical Report](https://arxiv.org/abs/2503.20215) **(Alibaba)** | 25.3.26
 - [Qwen2.5-VL Technical Report](https://arxiv.org/abs/2502.13923) **(Alibaba)** | 25.2.19
 - [Qwen2-VL: Enhancing Vision-Language Model's Perception of the World at Any Resolution](https://arxiv.org/abs/2409.12191) **(Alibaba)** | 24.9.18
 - [Qwen2 Technical Report](https://arxiv.org/abs/2407.10671) **(Alibaba)** | 24.7.15
@@ -99,6 +105,8 @@ continue update 🤗
 <details open>
 <summary>GPT</summary>
 
+- [Addendum to GPT-6 Astra System Card: GPT-6.1 Terra](https://deploymentsafety.openai.com/gpt-6-1-terra) **(OpenAI)** | 26.10.26
+- [GPT-6 Astra System Card](https://deploymentsafety.openai.com/gpt-6-astra) **(OpenAI)** | 26.9.3
 - [OpenAI GPT-5 System Card](https://arxiv.org/abs/2601.03267) **(OpenAI)** | 25.12.19
 - [GPT-4o System Card](https://arxiv.org/abs/2410.21276) **(OpenAI)** | 24.10.25
 - [GPT-4 Technical Report](https://arxiv.org/abs/2303.08774) **(OpenAI)** | 23.3.15
@@ -108,6 +116,8 @@ continue update 🤗
 <details open>
 <summary>Gemini</summary>
 
+- [Gemini 4 Argon Model Card](https://deepmind.google/models/model-cards/gemini-4-argon/) **(Google DeepMind)** | 26.10.13
+- [Gemini 3 Pro Model Card](https://deepmind.google/models/model-cards/gemini-3-pro/) **(Google DeepMind)** | 25.11.18
 - [Gemini 2.5: Pushing the Frontier with Advanced Reasoning, Multimodality, Long Context, and Next Generation Agentic Capabilities](https://arxiv.org/abs/2507.06261) **(Google DeepMind)** | 25.7.7
 - [Gemini 1.5: Unlocking multimodal understanding across millions of tokens of context](https://arxiv.org/abs/2403.05530) **(Google DeepMind)** | 24.3.8
 - [Gemini: A Family of Highly Capable Multimodal Models](https://arxiv.org/abs/2312.11805) **(Google DeepMind)** | 23.12.19
@@ -117,6 +127,7 @@ continue update 🤗
 <details open>
 <summary>Gemma</summary>
 
+- [Gemma 4 Technical Report](https://arxiv.org/abs/2607.02770) **(Google DeepMind)** | 26.7.2
 - [Gemma 3 Technical Report](https://arxiv.org/abs/2503.19786) **(Google DeepMind)** | 25.3.25
 - [PaliGemma 2: A Family of Versatile VLMs for Transfer](https://arxiv.org/abs/2412.03555) **(Google DeepMind)** | 24.12.4
 - [PaliGemma: A versatile 3B VLM for transfer](https://arxiv.org/abs/2407.07726) **(Google DeepMind)** | 24.7.10
@@ -135,6 +146,8 @@ continue update 🤗
 <details open>
 <summary>DeepSeek</summary>
 
+- [DeepSeek-OCR 2: Visual Causal Flow](https://arxiv.org/abs/2601.20552) **(DeepSeek-AI)** | 26.1.28
+- [DeepSeek-OCR: Contexts Optical Compression](https://arxiv.org/abs/2510.18234) **(DeepSeek-AI)** | 25.10.21
 - [DeepSeek-VL2: Mixture-of-Experts Vision-Language Models for Advanced Multimodal Understanding](https://arxiv.org/abs/2412.10302) **(DeepSeek-AI)** | 24.12.13
 - [DeepSeek-VL: Towards Real-World Vision-Language Understanding](https://arxiv.org/abs/2403.05525) **(DeepSeek-AI)** | 24.3.8
 
@@ -143,6 +156,7 @@ continue update 🤗
 <details open>
 <summary>Seed</summary>
 
+- [Seed2.1 Officially Released: Advancing AI Productivity](https://seed.bytedance.com/en/blog/seed2-1-officially-released-advancing-ai-productivity) **(ByteDance)** | 26.6.23
 - [Seed1.5-VL Technical Report](https://arxiv.org/abs/2505.07062) **(ByteDance)** | 25.5.11
 
 </details>
@@ -158,6 +172,7 @@ continue update 🤗
 <details open>
 <summary>Nova</summary>
 
+- [Amazon Nova 2: Multimodal reasoning and generation models](https://www.amazon.science/publications/amazon-nova-2-multimodal-reasoning-and-generation-models) **(Amazon)** | 25.12.2
 - [The Amazon Nova Family of Models: Technical Report and Model Card](https://arxiv.org/abs/2506.12103) **(Amazon)** | 25.3.17
 
 </details>
@@ -165,6 +180,7 @@ continue update 🤗
 <details open>
 <summary>Kimi</summary>
 
+- [Introducing Kimi K3.1 Pro](https://www.kimi.ai/blog/kimi-k3-1-pro) **(Moonshot AI)** | 26.10.24
 - [Kimi K2.5: Visual Agentic Intelligence](https://arxiv.org/abs/2602.02276) **(Moonshot AI)** | 26.2.2
 - [Kimi-VL Technical Report](https://arxiv.org/abs/2504.07491) **(Moonshot AI)** | 25.4.10
 
@@ -173,6 +189,7 @@ continue update 🤗
 <details open>
 <summary>GLM-V</summary>
 
+- [GLM-5.3-Flash: Frontier Intelligence, Flash Cost](https://z.ai/blog/glm-5.3-flash) **(Zhipu AI)** | 26.8.26
 - [GLM-4.5V and GLM-4.1V-Thinking: Towards Versatile Multimodal Reasoning with Scalable Reinforcement Learning](https://arxiv.org/abs/2507.01006) **(Zhipu AI,THU)** | 25.7.1
 - [CogVLM2: Visual Language Models for Image and Video Understanding](https://arxiv.org/abs/2408.16500) **(Zhipu AI,THU)** | 24.8.29
 - [CogVLM: Visual Expert for Pretrained Language Models](https://arxiv.org/abs/2311.03079) **(Zhipu AI,THU)** | 23.11.6
@@ -193,6 +210,7 @@ continue update 🤗
 
 - [LLaVA-UHD v4: What Makes Efficient Visual Encoding in MLLMs?](https://arxiv.org/abs/2605.08985) **(THU,ModelBest)** | 26.5.9
 - [LLaVA-OneVision-1.5: Fully Open Framework for Democratized Multimodal Training](https://arxiv.org/abs/2509.23661) **(LLaVA Community)** | 25.9.28
+- [LLaVA-Video: Video Instruction Tuning With Synthetic Data](https://arxiv.org/abs/2410.02713) **(NTU,BUPT,ByteDance)** | 24.10.3
 - [LLaVA-OneVision: Easy Visual Task Transfer](https://arxiv.org/abs/2408.03326) **(ByteDance,NTU,CUHK,HKUST)** | 24.8.6
 - [Improved Baselines with Visual Instruction Tuning](https://arxiv.org/abs/2310.03744) **(UWM,Microsoft)** | 23.10.5
 - [Visual Instruction Tuning](https://arxiv.org/abs/2304.08485) **(UWM,Microsoft)** | 23.4.17
@@ -202,6 +220,7 @@ continue update 🤗
 <details open>
 <summary>MiMo</summary>
 
+- [MiMo-V2.6: Scaling Reinforcement Learning Towards Self-Improvement](https://arxiv.org/abs/2610.11959) **(Xiaomi)** | 26.10.8
 - [MiMo-VL Technical Report](https://arxiv.org/abs/2506.03569) **(Xiaomi)** | 25.6.4
 
 </details>
@@ -209,6 +228,8 @@ continue update 🤗
 <details open>
 <summary>PaddleOCR</summary>
 
+- [PaddleOCR-VL-1.6: Expanding the Frontier of Document Parsing with Under-Optimized Region Refinement and Progressive Post-Training](https://arxiv.org/abs/2606.03264) **(Baidu)** | 26.6.2
+- [PaddleOCR-VL-1.5: Towards a Multi-Task 0.9B VLM for Robust In-the-Wild Document Parsing](https://arxiv.org/abs/2601.21957) **(Baidu)** | 26.1.29
 - [PaddleOCR-VL: Boosting Multilingual Document Parsing via a 0.9B Ultra-Compact Vision-Language Model](https://arxiv.org/abs/2510.14528) **(Baidu)** | 25.10.16
 
 </details>
@@ -216,11 +237,27 @@ continue update 🤗
 <details open>
 <summary>HunyuanOCR</summary>
 
+- [HunyuanOCR-1.5: Making Lightweight OCR VLMs Faster and Better](https://arxiv.org/abs/2607.04884) **(Tencent)** | 26.7.6
 - [HunyuanOCR Technical Report](https://arxiv.org/abs/2511.19575) **(Tencent)** | 25.11.24
 
 </details>
 
 
+
+
+<details open>
+<summary>Pistis</summary>
+
+- [Pistis Technical Report](https://arxiv.org/abs/2609.28554) **(ByteDance)** | 26.9.23
+
+</details>
+
+<details open>
+<summary>StepFun</summary>
+
+- [STEP3-VL-10B Technical Report](https://arxiv.org/abs/2601.09668) **(StepFun)** | 26.1.14
+
+</details>
 
 
 ## 📑 Document Understanding
@@ -229,8 +266,16 @@ continue update 🤗
 <details open>
 <summary>2026</summary>
 
+- [Unlimited OCR Works 2](https://arxiv.org/abs/2610.39308) **(Baidu)** | 26.10.29
+- [MiniCPM-OCR: Fast, accurate OCR with correctness assessment](https://github.com/OpenBMB/MiniCPM-OCR) **(OpenBMB)** | 26.10.27
+- [Read, Parse, Describe: Unified Document Parsing with Visual Element Description Generation](https://arxiv.org/abs/2610.20335) **(KIT,University of Alberta,Hunan University)** | 26.10.14 | [Code](https://github.com/yufanchen96/RPD)
+- [WeVisDoc: From Coverage to Capability for Robust End-to-End Document Parsing](https://arxiv.org/abs/2609.20423) **(Tencent)** | 26.9.17 | [Code](https://github.com/Tencent/WeVisDoc)
+- [Jina-OCR-v1: Efficient Document Parsing with Speculative Decoding and Dense Verifiable Rewards](https://arxiv.org/abs/2609.03181) **(Jina AI)** | 26.9.2
 - [MonkeyOCRv2: A Visual-Text Foundation Model for Document AI](https://arxiv.org/abs/2607.11562) **(HUST)** | 26.7.13
+- [Infinity-Parser2 Technical Report](https://arxiv.org/abs/2607.07836) **(INF Team)** | 26.7.8
 - [HunyuanOCR-1.5: Making Lightweight OCR VLMs Faster and Better](https://arxiv.org/abs/2607.04884) **(Tencent)** | 26.7.6
+- [Unlimited OCR Works](https://arxiv.org/abs/2606.23050) **(Baidu)** | 26.6.22 | [Code](https://github.com/baidu/Unlimited-OCR)
+- [How Far Is Document Parsing from Solved? PureDocBench: A Source-Traceable Benchmark across Clean, Degraded, and Real-World Settings](https://arxiv.org/abs/2605.07492) **(UCAS,CASIA,NWPU,JLU,USTC,PKU,HelloGroup,ShanghaiTech)** | 26.5.8
 - [Multimodal OCR: Parse Anything from Documents](https://arxiv.org/abs/2603.13032) **(HUST,Xiaohongshu)** | 26.3.13
 - [Qianfan-OCR: A Unified End-to-End Model for Document Intelligence](https://arxiv.org/abs/2603.13398) **(Baidu)** | 26.3.11
 - [GLM-OCR Technical Report](https://arxiv.org/abs/2603.10910) **(Zhipu AI,THU)** | 26.3.11
@@ -249,12 +294,14 @@ continue update 🤗
 - [dots.ocr: Multilingual Document Layout Parsing in a Single Vision-Language Model](https://arxiv.org/abs/2512.02498) **(Xiaohongshu)** | 25.12.2
 - [HunyuanOCR Technical Report](https://arxiv.org/abs/2511.19575) **(Tencent)** | 25.11.24
 - [MonkeyOCR v1.5 Technical Report: Unlocking Robust Document Parsing for Complex Patterns](https://arxiv.org/abs/2511.10390) **(HUST)** | 25.11.13
+- [olmOCR 2: Unit Test Rewards for Document OCR](https://arxiv.org/abs/2510.19817) **(Allen AI)** | 25.10.22
 - [DeepSeek-OCR: Contexts Optical Compression](https://arxiv.org/abs/2510.18234) **(DeepSeek-AI)** | 25.10.21
 - [PaddleOCR-VL: Boosting Multilingual Document Parsing via a 0.9B Ultra-Compact Vision-Language Model](https://arxiv.org/abs/2510.14528) **(Baidu)** | 25.10.16
 - [MinerU2.5: A Decoupled Vision-Language Model for Efficient High-Resolution Document Parsing](https://arxiv.org/abs/2509.22186) **(Shanghai AI Lab)** | 25.9.26
 - [Logics-Parsing Technical Report](https://arxiv.org/abs/2509.19760) **(Alibaba)** | 25.9.24
 - [POINTS-Reader: Distillation-Free Adaptation of Vision-Language Models for Document Conversion](https://arxiv.org/abs/2509.01215) **(Tencent)** | 25.9.1
 - [DocThinker: Explainable Multimodal Large Language Models with Rule-based Reinforcement Learning for Document Understanding](https://arxiv.org/abs/2508.08589) **(HUST,Alibaba)** | 25.8.12
+- [DocR1: Evidence Page-Guided GRPO for Multi-Page Document Understanding](https://arxiv.org/abs/2508.07313) **(USTC,iFLYTEK Research)** | 25.8.10
 - [MMESGBench: Pioneering Multimodal Understanding and Complex Reasoning Benchmark for ESG Tasks](https://arxiv.org/abs/2507.18932) **(NTU)** | 25.7.25
 - [MonkeyOCR: Document Parsing with a Structure-Recognition-Relation Triplet Paradigm](https://arxiv.org/abs/2506.05218) **(HUST)** | 25.6.5
 - [Dolphin: Document Image Parsing via Heterogeneous Anchor Prompting](https://arxiv.org/abs/2505.14059) **(ByteDance)** | 25.5.20
@@ -379,9 +426,19 @@ continue update 🤗
 
 
 <details open>
+<summary>2026</summary>
+
+- [Reason Through the Latent! Making Latent Visual Reasoning Necessary](https://arxiv.org/abs/2609.06746) **(Korea University,AIGEN Sciences)** | 26.9.6
+- [Uncovering Understanding-Generation Synergy in Native Unified Multimodal Models: From Representation, Task to System](https://arxiv.org/abs/2609.01607) **(NTU,SenseTime)** | 26.9.1
+
+</details>
+
+<details open>
 <summary>2025</summary>
 
-- [VLM-R1: A Stable and Generalizable R1-style Large Vision-Language Model](https://arxiv.org/abs/2504.04974) **(ZJU,Om AI)** | 25.4.10
+- [Inverse-LLaVA: Rethinking Multimodal Alignment via Text-to-Vision Mapping](https://arxiv.org/abs/2508.12466) **(Vanderbilt University)** | 25.8.17
+- [Open Vision Reasoner: Transferring Linguistic Cognitive Behavior for Visual Reasoning](https://arxiv.org/abs/2507.05255) **(JHU,StepAI,BUPT,UCAS,THU,HUST)** | 25.7.7
+- [VLM-R1: A Stable and Generalizable R1-style Large Vision-Language Model](https://arxiv.org/abs/2504.07615) **(ZJU,Om AI)** | 25.4.10 | [Code](https://github.com/om-ai-lab/VLM-R1)
 - [Open-Qwen2VL: Compute-Efficient Pre-Training of Fully-Open Multimodal LLMs on Academic Resources](https://arxiv.org/abs/2504.00595) **(UCSB,ByteDance,Nvidia)** | 25.4.1 
 - [R1-VL: Learning to Reason with Multimodal Large Language Models via Step-wise Group Relative Policy Optimization](https://arxiv.org/abs/2503.12937) **(NTU,THU)** | 25.3.17
 - [R1-Onevision: Advancing Generalized Multimodal Reasoning through Cross-Modal Formalization](https://arxiv.org/abs/2503.10615) **(ZJU,RUC,Tencent)** | 25.3.13
@@ -446,8 +503,26 @@ continue update 🤗
 ## 🎯 Grounded MLLM
 
 <details open>
+<summary>2026</summary>
+
+- [Xiaomi-Lens-0 Technical Report](https://arxiv.org/abs/2610.23279) **(Xiaomi)** | 26.10.16
+- [Visually Grounded Self-Reflection for Vision-Language Models via Reinforcement Learning](https://arxiv.org/abs/2607.02490) **(NYU,UT-Austin)** | 26.7.2
+- [Thinking with Visual Grounding](https://arxiv.org/abs/2606.16122) **(UCLA)** | 26.6.15
+
+</details>
+
+<details open>
+<summary>2025</summary>
+
+- [Grounded Reinforcement Learning for Visual Reasoning](https://arxiv.org/abs/2505.23678) **(CMU)** | 25.5.29
+- [Multimodal Reference Visual Grounding](https://arxiv.org/abs/2504.02876) **(UT Dallas)** | 25.4.2
+
+</details>
+
+<details open>
 <summary>2024</summary>
 
+- [Ferret-UI 2: Mastering Universal User Interface Understanding Across Platforms](https://arxiv.org/abs/2410.18967) **(Apple,UT-Austin)** | 24.10.24
 - [SpatialRGPT: Grounded Spatial Reasoning in Vision Language Model](https://arxiv.org/abs/2406.01584) **(UCSD,HKU,NVIDIA)** | 24.6.3 | arXiv | [Code](https://www.anjiecheng.me/SpatialRGPT)
 - [Groma: Localized Visual Tokenization for Grounding Multimodal Large Language Models](https://arxiv.org/abs/2404.13013) **(HKU,ByteDance)** | 24.4.19 | ECCV24 | [Code](https://github.com/FoundationVision/Groma)
 - [Ferret-v2: An Improved Baseline for Referring and Grounding with Large Language Models](https://arxiv.org/abs/2404.07973) **(CU,UCSB,Apple)** | 24.04.11 | arXiv | Code
@@ -462,7 +537,7 @@ continue update 🤗
 <summary>2023</summary>
 
 - [LLaVA-Grounding: Grounded Visual Chat with Large Multimodal Models](https://arxiv.org/abs/2312.02949) **(HKUST,SCUT,IDEA,CUHK)** | 23.12.05 | arXiv | [Code](https://github.com/UX-Decoder/LLaVA-Grounding)
-- [Ferret: Refer and Ground Anything Anywhere at Any Granularity](https://arxiv.org/abs/2310.03744) **(CU,Apple)** | 23.10.11 | arXiv | [Code](https://github.com/apple/ml-ferret)
+- [Ferret: Refer and Ground Anything Anywhere at Any Granularity](https://arxiv.org/abs/2310.07704) **(CU,Apple)** | 23.10.11 | arXiv | [Code](https://github.com/apple/ml-ferret)
 - [BuboGPT: Enabling Visual Grounding in Multi-Modal LLMs](https://arxiv.org/abs/2307.08581) **(ByteDance)** | 23.07.17 | arXiv | [Code](https://github.com/magic-research/bubogpt)
 - [Shikra: Unleashing Multimodal LLM's Referential Dialogue Magic](https://arxiv.org/abs/2306.15195) **(SenseTime,BUAA,SJTU)** | 23.06.27 | arXiv | [Code](https://github.com/shikras/shikra)
 - [Kosmos-2: Grounding Multimodal Large Language Models to the World](https://arxiv.org/abs/2306.14824) **(Microsoft)** | 23.06.26 | arXiv | [Code](https://github.com/microsoft/unilm/tree/master/kosmos-2)
@@ -475,8 +550,27 @@ continue update 🤗
 
 
 <details open>
+<summary>2026</summary>
+
+- [VideoEvolve: Co-Evolving Memory and Retrieval for Long Video Understanding](https://arxiv.org/abs/2610.10183) **(Alibaba,USTC,SJTU,UCAS,BUAA)** | 26.10.7
+- [HIMMEL: Hierarchical Interleaved Multi-stream Motion Encoding for Long Video Understanding](https://arxiv.org/abs/2605.08158) **(Tencent,UCAS,Beijing Forestry University,THU)** | 26.5.4
+- [VideoThinker: Building Agentic VideoLLMs with LLM-Guided Tool Reasoning](https://arxiv.org/abs/2601.15724) **(ZJU,FDU,WHU,Shanghai AI Lab,Shanghai Innovation Institute)** | 26.1.22
+- [Molmo2: Open Weights and Data for Vision-Language Models with Video Understanding and Grounding](https://arxiv.org/abs/2601.10611) **(Allen AI,UW)** | 26.1.15
+
+</details>
+
+<details open>
+<summary>2025</summary>
+
+- [Video-R1: Reinforcing Video Reasoning in MLLMs](https://arxiv.org/abs/2503.21776) **(CUHK,CUHK (SZ),THU,UCAS)** | 25.3.27
+- [VideoLLaMA 3: Frontier Multimodal Foundation Models for Image and Video Understanding](https://arxiv.org/abs/2501.13106) **(Alibaba,Hupan Lab)** | 25.1.22 | [Code](https://github.com/DAMO-NLP-SG/VideoLLaMA3)
+
+</details>
+
+<details open>
 <summary>2024</summary>
 
+- [LLaVA-Video: Video Instruction Tuning With Synthetic Data](https://arxiv.org/abs/2410.02713) **(NTU,BUPT,ByteDance)** | 24.10.3
 - [Artemis: Towards Referential Understanding in Complex Videos](https://arxiv.org/abs/2406.00258) **(UCAS,UB)** | 24.6.1 | arXiv | [Code](https://github.com/qiujihao19/Artemis)
 
 </details>
