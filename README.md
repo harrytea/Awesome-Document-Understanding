@@ -276,6 +276,7 @@ continue update 🤗
 - [HunyuanOCR-1.5: Making Lightweight OCR VLMs Faster and Better](https://arxiv.org/abs/2607.04884) **(Tencent)** | 26.7.6
 - [Unlimited OCR Works](https://arxiv.org/abs/2606.23050) **(Baidu)** | 26.6.22 | [Code](https://github.com/baidu/Unlimited-OCR)
 - [How Far Is Document Parsing from Solved? PureDocBench: A Source-Traceable Benchmark across Clean, Degraded, and Real-World Settings](https://arxiv.org/abs/2605.07492) **(UCAS,CASIA,NWPU,JLU,USTC,PKU,HelloGroup,ShanghaiTech)** | 26.5.8
+- [LensVLM: Selective Context Expansion for Compressed Visual Representation of Text](https://arxiv.org/abs/2605.07019) **(Apple,Duke University)** | 26.5.7 | NeurIPS26 | [Code](https://github.com/apple-aiml-research/ml-lensvlm)
 - [Multimodal OCR: Parse Anything from Documents](https://arxiv.org/abs/2603.13032) **(HUST,Xiaohongshu)** | 26.3.13
 - [Qianfan-OCR: A Unified End-to-End Model for Document Intelligence](https://arxiv.org/abs/2603.13398) **(Baidu)** | 26.3.11
 - [GLM-OCR Technical Report](https://arxiv.org/abs/2603.10910) **(Zhipu AI,THU)** | 26.3.11
