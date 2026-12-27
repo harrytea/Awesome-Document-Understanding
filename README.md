@@ -266,6 +266,7 @@ continue update 🤗
 <details open>
 <summary>2026</summary>
 
+- [PP-DocLayoutV4 Everywhere: An ONNX Port with Box-Level Parity across CPUs and GPUs](https://github.com/omnidocai/PP-DocLayoutV4/blob/main/paper/PP-DocLayoutV4-ONNX.pdf) **(OmniDoc)** | 26.11.28 | [Code](https://github.com/omnidocai/PP-DocLayoutV4)
 - [Unlimited OCR Works 2](https://arxiv.org/abs/2610.39308) **(Baidu)** | 26.10.29
 - [MiniCPM-OCR: Fast, accurate OCR with correctness assessment](https://github.com/OpenBMB/MiniCPM-OCR) **(OpenBMB)** | 26.10.27
 - [Read, Parse, Describe: Unified Document Parsing with Visual Element Description Generation](https://arxiv.org/abs/2610.20335) **(KIT,University of Alberta,Hunan University)** | 26.10.14 | [Code](https://github.com/yufanchen96/RPD)
